@@ -1,6 +1,11 @@
 Welcome to the Gerenciador-de-produtos wiki!
 ![Welcome ao Gerenciador de produtos](https://user-images.githubusercontent.com/88862015/156463985-d9f928bf-4226-4efd-91ad-ea02628583bb.jpg)
 
+Gabriel Marques de Souza - 42123291/
+Lucas Lanzani - 41623894/
+Raul Rory - 42140404/
+Vitor Ferreira – 42143462.
+
 ## O problema ou oportunidade percebida
 
 - Escolhemos um gerenciador de pedidos para Supermercados, pois hoje após fazer a lista não é garantido que produto vai estar disponível na prateleira.
