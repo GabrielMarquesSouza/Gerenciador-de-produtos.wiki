@@ -1,4 +1,5 @@
 Welcome to the Gerenciador-de-produtos wiki!
+![Welcome ao Gerenciador de produtos](https://user-images.githubusercontent.com/88862015/156463985-d9f928bf-4226-4efd-91ad-ea02628583bb.jpg)
 
 ## O problema ou oportunidade percebida
 
@@ -15,9 +16,7 @@ Welcome to the Gerenciador-de-produtos wiki!
 
 ## Identifique os clientes, usuários e demais envolvidos/impactados com o produto
 
-- publico jovem e adu
-![Welcome ao Gerenciador de produtos](https://user-images.githubusercontent.com/88862015/156463855-e0b17ba0-a585-4227-9b91-f78ee6484878.jpg)
-lto, para todos aqueles que frequentam supermercados 
+- publico jovem e adulto, para todos aqueles que frequentam supermercados 
 
 ## Descreva, em linhas gerais, quais as principais etapas necessárias para construir este produto.
 
@@ -36,5 +35,4 @@ lto, para todos aqueles que frequentam supermercados
 ## Avalie os riscos
 
 - Concorrentes, o sistema pode não ser aceito pelos usuários, por se tratar apenas de gerenciamento
-![Welcome ao Gerenciador de produtos](https://user-images.githubusercontent.com/88862015/156463871-eabcc8ea-af57-491e-98b6-5454a235fea3.jpg)
 .
