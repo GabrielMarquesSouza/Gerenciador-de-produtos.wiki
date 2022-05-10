@@ -40,5 +40,9 @@ Vitor Ferreira – 42143462.
 
 ## Avalie os riscos
 
-- Concorrentes, o sistema pode não ser aceito pelos usuários, por se tratar apenas de gerenciamento
-.
+- Concorrentes, o sistema pode não ser aceito pelos usuários, por se tratar apenas de gerenciamento.
+
+## Diagrama de Sequência Inicial
+
+![DiagramaDeSequencia (1)_page-0001](https://user-images.githubusercontent.com/88862015/167684090-386f21b1-d10d-49de-9819-4750754cb163.jpg)
+
