@@ -46,3 +46,8 @@ Vitor Ferreira – 42143462.
 
 ![DiagramaDeSequencia (1)_page-0001](https://user-images.githubusercontent.com/88862015/167684090-386f21b1-d10d-49de-9819-4750754cb163.jpg)
 
+
+
+## Diagrama de Sequência Detalhado
+![Sequencia_page-0001](https://user-images.githubusercontent.com/88862015/171311014-1f609f9f-d1f6-47f7-b0d7-88a7de019191.jpg)
+
